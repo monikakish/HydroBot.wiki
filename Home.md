@@ -1,7 +1,7 @@
-Welcome to the HydroBot wiki!
-HydroBot - User Manual 
+Welcome to the **HydroBot wiki**!
+**HydroBot **- User Manual 
 
-Software for interactive hydrogen/ deuterium-exchange mass spectrometry data analysis
+**Software for interactive hydrogen/ deuterium-exchange mass spectrometry data analysis**
 
 Authors: Monika Kish¹, Jonathan J. Phillips¹˒²
 ¹Living Systems Institute, Department of Biosciences, University of Exeter, UK
@@ -9,7 +9,7 @@ Authors: Monika Kish¹, Jonathan J. Phillips¹˒²
 
 
 ________________________________________
-1. Introduction
+**1. Introduction**
 HydroBot is an interactive desktop application for comprehensive HDX-MS data analysis and visualization. It provides:
 
 •	Uptake analysis at peptide level.
@@ -22,16 +22,16 @@ HydroBot is an interactive desktop application for comprehensive HDX-MS data ana
 
 •	Direct export to PyMOL for structural mapping.
 
-HydroBot streamlines HDX-MS workflows from raw .csv datasets to publication-ready figures and 3D structural insights.
+**HydroBot **streamlines HDX-MS workflows from raw .csv datasets to publication-ready figures and 3D structural insights.
 
 ________________________________________
-2. Installation
+**2. Installation**
 
-HydroBot is distributed as a stand-alone application. No Python installation is required.
+**HydroBot **is distributed as a stand-alone application. No Python installation is required.
 
 Simply download the latest version for your operating system from the [HydroBot GitHub releases page].
 
-Windows
+**Windows**
 
 1.	Download the latest HydroBot.exe from the [GitHub releases page].
 
@@ -42,7 +42,7 @@ Windows
 ⚠️ Note: On first launch, Windows Defender or macOS Gatekeeper may warn that the file is from an unknown developer. Select Run anyway to proceed.
 
 ________________________________________
-3. Input Data
+**3. Input Data**
 
 •	Supported: CSV output files from DynamX or converted files from other HDX software.
 
@@ -61,11 +61,11 @@ o	Uptake values per time point (with replicates)
 o	Protein state / cluster information
 
 ________________________________________
-4. Using HydroBot
+**4. Using HydroBot**
 
 HydroBot has four main tabs:
 
-4.1 HDX and Difference Analysis
+**4.1 HDX and Difference Analysis**
 
 •	Import dataset and select states for comparison.
 
@@ -88,7 +88,7 @@ o	Error distribution plots - replicate variability.
 👉 Tip: Use volcano plots with error distributions to evaluate both magnitude and confidence of changes.
 
 ________________________________________
-4.2 Clustering Analysis
+**4.2 Clustering Analysis**
 
 •	Compare three states at a time (subtract the other two from the reference).
 
@@ -107,7 +107,7 @@ o	Residue-level cluster heatmaps.
 o	Export cluster assignments to PyMOL for 3D mapping.
 ________________________________________
 
-4.3 Peptide Trajectory
+**4.3 Peptide Trajectory**
 
 •	Visualize temporal changes in peptide dynamics across labeling times.
 
@@ -122,7 +122,7 @@ o	Allosteric transitions
 o	Switching cluster dynamics
 
 ________________________________________
-4.4 File Conversion
+**4.4 File Conversion**
 
 •	Convert HDX-MS output files from non-DynamX formats.
 
@@ -131,7 +131,7 @@ ________________________________________
 •	Save converted CSV for downstream analysis.
 
 ________________________________________
-5. Structural Mapping in PyMOL
+**5. Structural Mapping in PyMOL**
 
 1.	Load a PDB file into HydroBot.
 
@@ -144,7 +144,7 @@ ________________________________________
 5.	Open PyMOL type run and drag the .pml file then press enter
 
 ________________________________________
-6. Example Workflow
+**6. Example Workflow**
 
 1.	Import a DynamX CSVs into HDX and Difference Analysis.
 
@@ -161,14 +161,14 @@ ________________________________________
 7.	Export results → PyMOL for 3D structural interpretation.
 
 ________________________________________
-7. Troubleshooting
+**7. Troubleshooting**
 
 •	Mismatched PDB mapping? Ensure sequence numbering matches dataset.
 
 •	Empty volcano/error plot? Confirm replicates exist for both compared states.
 
 ________________________________________
-8. Resources
+**8. Resources**
 
 •	GitHub: [insert link]
 
@@ -176,7 +176,7 @@ ________________________________________
 
 •	Contact:  Dr. Monika Kish - mkish@exeter.ac.uk
 ________________________________________
-9. Citation
+**9. Citation**
 
 If you use HydroBot in your work, please cite:
 
