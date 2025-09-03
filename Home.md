@@ -1,5 +1,5 @@
 Welcome to the **HydroBot wiki**!
-**HydroBot **- User Manual 
+- User Manual 
 
 **Software for interactive hydrogen/ deuterium-exchange mass spectrometry data analysis**
 
@@ -18,12 +18,12 @@ HydroBot is an interactive desktop application for comprehensive HDX-MS data ana
 
 •	Direct export to PyMOL for structural mapping.
 
-**HydroBot **streamlines HDX-MS workflows from raw .csv datasets to publication-ready figures and 3D structural insights.
+**HydroBot**streamlines HDX-MS workflows from raw .csv datasets to publication-ready figures and 3D structural insights.
 
 ________________________________________
 **2. Installation**
 
-**HydroBot **is distributed as a stand-alone application. No Python installation is required.
+**HydroBot**is distributed as a stand-alone application. No Python installation is required.
 
 Simply download the latest version for your operating system from the [HydroBot GitHub releases page].
 
@@ -35,7 +35,7 @@ Simply download the latest version for your operating system from the [HydroBot 
 
 3.	Double-click HydroBot.exe to launch the program.
 
-⚠️ Note: On first launch, Windows Defender or macOS Gatekeeper may warn that the file is from an unknown developer. Select Run anyway to proceed.
+⚠️ Note: On first launch, Windows Defender or macOS Gatekeeper may warn that the file is from an unknown developer. Select Keep and Run anyway to proceed.
 
 ________________________________________
 **3. Input Data**
