@@ -47,15 +47,15 @@ ________________________________________
 
 * Required fields typically include:
 
-* Peptide sequence
+> * Peptide sequence
 
-* Start / end residues
+> * Start / end residues
 
-* Charge
+> * Charge
 
-* Uptake values per time point (with replicates)
+> * Uptake values per time point (with replicates)
 
-* Protein state / cluster information
+> * Protein state / cluster information
 
 ________________________________________
 **4. Using HydroBot**
