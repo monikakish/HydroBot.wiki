@@ -3,10 +3,6 @@ Welcome to the **HydroBot wiki**!
 
 **Software for interactive hydrogen/ deuterium-exchange mass spectrometry data analysis**
 
-Authors: Monika Kish¹, Jonathan J. Phillips¹˒²
-¹Living Systems Institute, Department of Biosciences, University of Exeter, UK
-²Alan Turing Institute, London, UK
-
 
 ________________________________________
 **1. Introduction**
