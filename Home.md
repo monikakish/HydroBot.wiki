@@ -41,21 +41,21 @@ Simply download the latest version for your operating system from the [HydroBot 
 ________________________________________
 **3. Input Data**
 
-•	Supported: CSV output files from DynamX or converted files from other HDX software.
+* Supported: CSV output files from DynamX or converted files from other HDX software.
 
-•	If your data is not from DynamX, use the File Conversion tab to map required columns.
+* If your data is not from DynamX, use the File Conversion tab to map required columns.
 
-•	Required fields typically include:
+* Required fields typically include:
 
-o	Peptide sequence
+* Peptide sequence
 
-o	Start / end residues
+* Start / end residues
 
-o	Charge
+* Charge
 
-o	Uptake values per time point (with replicates)
+* Uptake values per time point (with replicates)
 
-o	Protein state / cluster information
+* Protein state / cluster information
 
 ________________________________________
 **4. Using HydroBot**
