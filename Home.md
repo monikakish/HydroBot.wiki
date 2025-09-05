@@ -153,8 +153,8 @@ ________________________________________
 
 
 **To perform clustering analysis:**
+<img width="1832" height="823" alt="image" src="https://github.com/user-attachments/assets/91cec2b8-80ea-4f2a-905e-38c229d4cc76" />
  
-<img width="1832" height="823" alt="image" src="https://github.com/user-attachments/assets/6ece61fa-4285-4831-b272-907016d6aeb3" />
 
 * Input number of clusters → Enter how many clusters you want to generate.
 * Select cluster colors → Pick a color for each cluster.
