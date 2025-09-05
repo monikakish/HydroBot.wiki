@@ -93,7 +93,7 @@ _👉 **Tip:** Use volcano plots with error distributions to evaluate both magni
 
 **To perform difference analysis:**
 
-<img width="1012" height="485" alt="image" src="https://github.com/user-attachments/assets/43ed2a2f-d5a9-4e7d-a7a1-aa1cf744649e" />
+<img width="1029" height="494" alt="image" src="https://github.com/user-attachments/assets/2c284fb2-4112-4cb4-8e1c-e5390d1a476c" />
 
  
 * Select alpha level → Choose your significance level.
@@ -154,8 +154,7 @@ ________________________________________
 
 **To perform clustering analysis:**
  
-<img width="940" height="408" alt="image" src="https://github.com/user-attachments/assets/f286bb85-01fb-41de-b987-18d550d775ab" />
-
+<img width="1832" height="823" alt="image" src="https://github.com/user-attachments/assets/6ece61fa-4285-4831-b272-907016d6aeb3" />
 
 * Input number of clusters → Enter how many clusters you want to generate.
 * Select cluster colors → Pick a color for each cluster.
