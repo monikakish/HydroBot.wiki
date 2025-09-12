@@ -43,6 +43,7 @@ ________________________________________
 **3. Input Data**
 
 * Supported: CSV output files from DynamX or converted files from other HDX software.
+* **State names:** state names must not contain spaces, special symbols etc. 
 
 * If your data is not from DynamX, use the File Conversion tab to map required columns. Refer to the File conversion section of this document!
 
